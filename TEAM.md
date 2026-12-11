@@ -2,7 +2,7 @@
 
 - **Tên nhóm**: FTS4
 - **Lớp**: K5-L3 · Track 5
-- **Nhóm đọc chéo Checkpoint 2 của chúng tôi**: 
+- **Nhóm đọc chéo Checkpoint 2 của chúng tôi**: Chờ giảng viên phân nhóm
 
 ## Thành viên
 
@@ -48,5 +48,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @bngcVu
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phụ trách Capstone và Checkpoint 2 với trợ lý AI (Claude Code) hỗ trợ: chép bản Ngày 6–9 của nhóm vào fork, viết model card DriverFast v2, điền mục Ngày 10 của Charter, cập nhật dòng A10 trong sổ đăng ký, nối số đo Ngày 10 vào đánh giá tác động và lập phiếu checkpoint-2.md.
+- Điều học được: Soát chéo nhiều file lộ ra điều mà từng file đạt riêng không cho thấy, như hai khái niệm “v2” khác nhau của DriverFast hay chủ hệ thống A05 không khớp; DI đạt ngưỡng cũng chưa đủ để nói mô hình sẵn sàng khi kiểm định chưa độc lập.
