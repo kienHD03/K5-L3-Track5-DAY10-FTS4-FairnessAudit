@@ -43,8 +43,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @LETHESHIYING
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phụ trách Lab 10 Phần B với trợ lý AI hỗ trợ chạy bảy lệnh, đối chiếu kết quả giao thoa, Rashomon, khiếu nại, thiếu nhân khẩu học và kiểm định LLM; phân tích báo cáo nhà cung cấp và điền tờ trả lời.
+- Điều học được: DI theo từng thuộc tính đạt ngưỡng chưa bảo đảm công bằng ở nhóm giao thoa hoặc gánh nặng khiếu nại; cần báo khoảng bất định, xem xét nhãn lịch sử và đo cả biến thiên khi gọi lại LLM trước khi kết luận về thiên lệch.
 
 ### @bngcVu
 
