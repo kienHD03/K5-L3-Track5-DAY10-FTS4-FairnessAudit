@@ -38,8 +38,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @emvuthosan
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phụ trách Lab 10 Phần A với trợ lý AI (Claude Code) hỗ trợ chạy script và soạn nháp: huấn luyện v1 và v2, chọn DI ngưỡng 0.80, bỏ biến để giảm thiểu, giải thích hồ sơ H00902 và đề xuất duyệt có điều kiện trong kiem-dinh.md, lab-10.md.
+- Điều học được: Bỏ khu vực, thiết bị, giới tính, tuổi và hôn nhân đưa DI khu vực từ 0.47 lên 0.99 và độ chính xác chỉ giảm từ 0.708 xuống 0.692, nhưng EO theo nhóm tuổi và PP theo khu vực lại xấu đi, nên phải báo cả chỉ số xấu thay vì chỉ chỉ số đẹp.
 
 ### @LETHESHIYING
 
