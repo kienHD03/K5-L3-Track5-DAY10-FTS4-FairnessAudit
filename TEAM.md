@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 10
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo Checkpoint 2 của chúng tôi**
+- **Tên nhóm**: FTS4
+- **Lớp**: K5-L3 · Track 5
+- **Nhóm đọc chéo Checkpoint 2 của chúng tôi**: 
 
 ## Thành viên
 
@@ -10,8 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | @kienHD03 | | | Kiểm tra môi trường, khởi tạo TEAM.md, Chu trình 1-3 (Biến đại diện, Tính tay, Thư từ chối) |
+| 2 | @emvuthosan | | | Lab 10 Phần A cốt lõi (v1, chọn chỉ số, giảm thiểu v2, giải thích, kiem-dinh.md, lab-10.md) |
+| 3 | @LETHESHIYING | | | Lab 10 Phần B nâng cao (Thẻ vai, Giao thoa, Rashomon, Khiếu nại, Thiếu nhân khẩu, Fairness theatre, LLM) |
+| 4 | @bngcVu | | | Capstone & Checkpoint 2 (Đồng bộ Ngày 9/DPIA, Model Card 10 mục, Charter Ngày 10, checkpoint-2.md, chốt nộp) |
 
 ## Vai trong ba chu trình và Lab 10
 
@@ -19,17 +21,32 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Biến đại diện | | | |
-| Chu trình 2 · Đo công bằng | | | |
-| Chu trình 3 · Thư từ chối | | | |
-| Lab 10 | | | |
-| Checkpoint 2 · người trình bày nếu được gọi | | | |
+| Chu trình 1 · Biến đại diện | @kienHD03 | @LETHESHIYING | @emvuthosan |
+| Chu trình 2 · Đo công bằng | @emvuthosan | @bngcVu | @kienHD03 |
+| Chu trình 3 · Thư từ chối | @bngcVu | @kienHD03 | @LETHESHIYING |
+| Lab 10 | @emvuthosan (Phần A) · @LETHESHIYING (Phần B) | @bngcVu (đối chiếu số) · @kienHD03 (rà luật) | @emvuthosan (Phần A, ghi lab-10.md) · @LETHESHIYING (Phần B) |
+| Checkpoint 2 · người trình bày nếu được gọi | @bngcVu (trình bày chính) | @kienHD03 (soát chéo, Q&A) | @emvuthosan · @LETHESHIYING (demo số liệu) |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @kienHD03
+
+- Việc đã làm: Kiểm tra môi trường chạy lab bằng check_setup.py, khởi tạo bảng phân công và xoay vai trong TEAM.md, soát biến đại diện cho 10 đặc trưng bằng Cramér's V trong bien-dai-dien.csv, tính tay tỷ lệ duyệt và TPR trên 20 ứng viên trong tinh-tay.md, và soạn thư từ chối bằng lời thường kèm lưu ý cho Ủy ban cho hồ sơ H01232 trong thu-tu-choi.md.
+- Điều học được: Bỏ trực tiếp thuộc tính nhạy cảm không đủ để mô hình công bằng vì biến đại diện như tên đệm (Cramér's V = 1.00 với giới tính) hay tỷ lệ bỏ trống ở số năm kinh nghiệm vẫn truyền thiên lệch; cùng một mô hình có thể đạt tỷ lệ duyệt ngang nhau nhưng vẫn bất công về cơ hội ngang nhau (TPR); và nếu lý do thật không thể giải thích minh bạch cho ứng viên thì không nên giữ đặc trưng đó trong mô hình.
+
+### @emvuthosan
+
+- Việc đã làm:
+- Điều học được:
+
+### @LETHESHIYING
+
+- Việc đã làm:
+- Điều học được:
+
+### @bngcVu
 
 - Việc đã làm:
 - Điều học được:
